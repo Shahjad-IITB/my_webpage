@@ -1,0 +1,98 @@
+body{
+    background-image:url(backk.jpeg);
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+}
+
+#name{
+    font-size: 30px;
+}
+
+#linkdin, #insta{
+    height: 30px; 
+    width: 30px;
+    border-radius: 10px;
+}
+#youtube{
+    height: 30px; 
+    width: 40px;
+    border-radius: 10px;
+}
+
+#topmate{
+    height: 30px; 
+    width: 30px;
+    border-radius: 50%;
+}
+
+#insta:hover{
+    content: url(instaa.png);
+}
+#topmate:hover{
+    content: url(topmatee.png);
+}
+#youtube:hover{
+    content: url(Youtubee.png);
+}
+#linkdin:hover{
+    content: url(linkdinn.png);
+}
+
+.nav{
+    display: grid;
+    grid-template-columns: 2fr repeat(8,1fr);
+    padding-top: 10px;
+    margin-left: 15px;
+    text-align: center;
+    font-family: lucida console;
+    font-size: 18px;
+    position: sticky;
+    top: 0;
+}
+.container{
+    height: 700px;
+    display: flex;
+    
+}
+h2{
+    text-align: center;
+    font-family: lucida console;
+}
+.abc{
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px black;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 200px;
+    margin-bottom: 150px;
+    align-content: center;
+}
+
+#aboutme{
+    margin-top: 150px;
+    padding: 20px;
+    font-size: 20px;
+}
+
+#img img{
+    margin-top: 80px;
+    margin-left: 50px;
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+}
+
+#img img:hover{
+    height: 370px;
+    width: 370px;
+    box-shadow: 5px 5px 10px aqua;
+    border-radius: 50%;
+    transition: 1s;
+}
+
+.list:hover{
+    font-weight: bold;
+    color: aqua;
+}
